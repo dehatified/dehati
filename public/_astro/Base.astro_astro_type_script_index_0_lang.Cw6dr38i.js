@@ -1,0 +1,1 @@
+globalThis.process??={},globalThis.process.env??={};import"./CartSystem.DBl_h1Qo.js";
